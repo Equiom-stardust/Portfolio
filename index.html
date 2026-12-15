@@ -1,11 +1,417 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Arish Thapa | Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: #f5f4ee;
+            color: #17231f;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: min(1100px, 90%);
+            margin: auto;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #245b48;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: #68756f;
+        }
+
+        nav a:hover {
+            color: #245b48;
+        }
+
+        .hero {
+            min-height: 550px;
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            align-items: center;
+            gap: 40px;
+            padding: 60px 0;
+        }
+
+        .eyebrow {
+            color: #245b48;
+            font-weight: bold;
+            letter-spacing: 3px;
+            font-size: 13px;
+        }
+
+        h1 {
+            font-size: clamp(50px, 8vw, 90px);
+            line-height: 1;
+            letter-spacing: -5px;
+            margin: 20px 0;
+        }
+
+        h1 span {
+            color: #245b48;
+        }
+
+        .intro {
+            color: #68756f;
+            font-size: 18px;
+            max-width: 500px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 22px;
+            margin-top: 20px;
+            margin-right: 10px;
+            background: #245b48;
+            color: white;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #183e31;
+        }
+
+        .btn.secondary {
+            background: transparent;
+            color: #17231f;
+            border: 1px solid #aaa;
+        }
+
+        .visual {
+            min-height: 350px;
+            background: #245b48;
+            border-radius: 50% 50% 10px 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .monogram {
+            color: #c7e27b;
+            font-size: 110px;
+            font-weight: bold;
+        }
+
+        .visual small {
+            position: absolute;
+            bottom: 20px;
+            color: white;
+            letter-spacing: 2px;
+        }
+
+        section {
+            padding: 65px 0;
+            border-top: 1px solid #ddd;
+        }
+
+        h2 {
+            font-size: 45px;
+            line-height: 1.1;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .about-grid p {
+            color: #68756f;
+        }
+
+        .facts {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .fact {
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .fact strong {
+            display: block;
+            color: #245b48;
+            font-size: 25px;
+        }
+
+        .fact span {
+            color: #68756f;
+        }
+
+        .education {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .edu-card {
+            padding: 25px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .edu-card h3 {
+            font-size: 22px;
+        }
+
+        .edu-card p {
+            color: #68756f;
+        }
+
+        .contact {
+            background: #245b48;
+            color: white;
+            padding: 55px 0;
+        }
+
+        .contact p {
+            color: #ddd;
+        }
+
+        .contact a {
+            color: #c7e27b;
+            margin-right: 25px;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            padding: 20px 0;
+            color: #68756f;
+            font-size: 14px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .intro {
+                margin: auto;
+            }
+
+            .visual {
+                min-height: 270px;
+            }
+
+            .about-grid,
+            .education {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 55px;
+            }
+
+            h2 {
+                font-size: 35px;
+            }
+
+            .contact a {
+                display: block;
+                margin: 12px 0;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    Arish Thapa ims college 
+
+    <div class="container">
+
+        <header>
+            <div class="logo">ARISH<span>.</span></div>
+
+            <nav>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+
+            <div class="hero">
+                <div>
+                    <div class="eyebrow">PERSONAL PORTFOLIO</div>
+
+                    <h1>
+                        Hi, I'm<br>
+                        <span>Arish Thapa.</span>
+                    </h1>
+
+                    <p class="intro">
+                        A student building a strong foundation in
+                        information technology, exploring creativity
+                        and technology to solve real-world problems.
+                    </p>
+
+                    <a href="#education" class="btn">My Education</a>
+                    <a href="#contact" class="btn secondary">Contact Me</a>
+                </div>
+
+                <div class="visual">
+                    <div class="monogram">AT</div>
+                    <small>CURIOUS MIND · GROWING EVERY DAY</small>
+                </div>
+            </div>
+
+            <section id="about">
+
+                <h2>A Little About Me.</h2>
+
+                <div class="about-grid">
+
+                    <p>
+                        I'm Arish Thapa, currently studying BIM at
+                        IMS College. I'm interested in technology
+                        and the opportunities it creates.
+
+                        This portfolio is a simple introduction
+                        to who I am and my educational journey.
+                    </p>
+
+                    <div class="facts">
+
+                        <div class="fact">
+                            <strong>01</strong>
+                            <span>Always Learning</span>
+                        </div>
+
+                        <div class="fact">
+                            <strong>02</strong>
+                            <span>Technology Focused</span>
+                        </div>
+
+                        <div class="fact">
+                            <strong>BIM</strong>
+                            <span>Current Program</span>
+                        </div>
+
+                        <div class="fact">
+                            <strong>Nepal</strong>
+                            <span>Based In</span>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section id="education">
+
+                <h2>My Education.</h2>
+
+                <div class="education">
+
+                    <div class="edu-card">
+                        <h3>BIM</h3>
+                        <p>IMS College</p>
+                        <small>Current Studies</small>
+                    </div>
+
+                    <div class="edu-card">
+                        <h3>+2 Management</h3>
+                        <p>Triton International College</p>
+                        <small>Higher Secondary Education</small>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <section class="contact" id="contact">
+
+        <div class="container">
+
+            <h2>Let's Connect!</h2>
+
+            <p>
+                Have a question or opportunity?
+                Feel free to contact me.
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:arishthapa90@gmail.com">
+                    arishthapa90@gmail.com
+                </a>
+            </p>
+
+            <p>
+                Phone:
+                <a href="tel:9748287570">
+                    9748287570
+                </a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="container">
+            © 2026 Arish Thapa. All Rights Reserved.
+        </div>
+    </footer>
+
 </body>
 </html>
