@@ -1,12 +1,15 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arish Thapa | Portfolio</title>
+
+    <title>Arish Thapa | Digital Portfolio</title>
 
     <style>
+
         * {
             box-sizing: border-box;
         }
@@ -17,8 +20,8 @@
 
         body {
             margin: 0;
-            background: #f5f4ee;
-            color: #17231f;
+            background: #111a2b;
+            color: #f5f7fc;
             font-family: Arial, sans-serif;
             line-height: 1.6;
         }
@@ -29,7 +32,8 @@
         }
 
         .container {
-            width: min(1100px, 90%);
+            width: 90%;
+            max-width: 1100px;
             margin: auto;
         }
 
@@ -38,16 +42,17 @@
             justify-content: space-between;
             align-items: center;
             padding: 25px 0;
-            border-bottom: 1px solid #ddd;
+            border-bottom: 1px solid #344056;
         }
 
         .logo {
-            font-size: 24px;
+            font-size: 20px;
             font-weight: bold;
+            letter-spacing: 2px;
         }
 
         .logo span {
-            color: #245b48;
+            color: #8bd5ff;
         }
 
         nav {
@@ -56,130 +61,139 @@
         }
 
         nav a {
-            color: #68756f;
+            color: #aab6c9;
         }
 
         nav a:hover {
-            color: #245b48;
+            color: #8bd5ff;
         }
 
         .hero {
-            min-height: 550px;
             display: grid;
             grid-template-columns: 1.2fr .8fr;
             align-items: center;
-            gap: 40px;
-            padding: 60px 0;
+            gap: 50px;
+            padding: 90px 0;
         }
 
-        .eyebrow {
-            color: #245b48;
-            font-weight: bold;
-            letter-spacing: 3px;
+        .tag {
+            display: inline-block;
+            padding: 7px 15px;
+            border: 1px solid #344056;
+            border-radius: 30px;
+            color: #8bd5ff;
             font-size: 13px;
         }
 
         h1 {
-            font-size: clamp(50px, 8vw, 90px);
-            line-height: 1;
-            letter-spacing: -5px;
-            margin: 20px 0;
+            font-size: clamp(50px, 7vw, 85px);
+            line-height: 1.05;
+            margin: 25px 0;
+            letter-spacing: -4px;
         }
 
         h1 span {
-            color: #245b48;
+            color: #8bd5ff;
         }
 
-        .intro {
-            color: #68756f;
-            font-size: 18px;
-            max-width: 500px;
+        .lead {
+            color: #aab6c9;
+            font-size: 17px;
+            max-width: 550px;
         }
 
-        .btn {
+        .button {
             display: inline-block;
-            padding: 13px 22px;
+            padding: 13px 20px;
             margin-top: 20px;
             margin-right: 10px;
-            background: #245b48;
-            color: white;
-            border-radius: 5px;
+            border-radius: 8px;
+            background: linear-gradient(100deg, #77cfff, #b5a2ff);
+            color: #111a2b;
             font-weight: bold;
         }
 
-        .btn:hover {
-            background: #183e31;
-        }
-
-        .btn.secondary {
+        .button.secondary {
             background: transparent;
-            color: #17231f;
-            border: 1px solid #aaa;
+            color: white;
+            border: 1px solid #344056;
         }
 
-        .visual {
-            min-height: 350px;
-            background: #245b48;
-            border-radius: 50% 50% 10px 10px;
+        .profile-card {
+            padding: 30px;
+            background: #1a2941;
+            border: 1px solid #344056;
+            border-radius: 20px;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 25px;
+            background: linear-gradient(135deg, #8bd5ff, #b5a2ff);
+            color: #111a2b;
             display: flex;
             justify-content: center;
             align-items: center;
-            position: relative;
-        }
-
-        .monogram {
-            color: #c7e27b;
-            font-size: 110px;
+            font-size: 40px;
             font-weight: bold;
+            margin-bottom: 25px;
         }
 
-        .visual small {
-            position: absolute;
-            bottom: 20px;
-            color: white;
-            letter-spacing: 2px;
+        .profile-card h2 {
+            margin-bottom: 0;
+        }
+
+        .sub {
+            color: #aab6c9;
+            margin-top: 5px;
+        }
+
+        .profile-line {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 12px 0;
+            border-top: 1px solid #344056;
+            font-size: 14px;
+        }
+
+        .profile-line span:first-child {
+            color: #aab6c9;
+        }
+
+        .profile-line span:last-child {
+            text-align: right;
+            overflow-wrap: anywhere;
         }
 
         section {
-            padding: 65px 0;
-            border-top: 1px solid #ddd;
+            padding: 70px 0;
+            border-top: 1px solid #344056;
         }
 
-        h2 {
+        .kicker {
+            color: #8bd5ff;
+            letter-spacing: 3px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        h2.section-title {
             font-size: 45px;
-            line-height: 1.1;
+            margin-top: 10px;
         }
 
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 40px;
+        .about-panel {
+            padding: 30px;
+            background: #1a2941;
+            border: 1px solid #344056;
+            border-radius: 15px;
+            color: #aab6c9;
         }
 
-        .about-grid p {
-            color: #68756f;
-        }
-
-        .facts {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 15px;
-        }
-
-        .fact {
-            padding: 20px;
-            border: 1px solid #ddd;
-            border-radius: 5px;
-        }
-
-        .fact strong {
-            display: block;
-            color: #245b48;
-            font-size: 25px;
-        }
-
-        .fact span {
-            color: #68756f;
+        .about-panel strong {
+            color: white;
         }
 
         .education {
@@ -189,43 +203,79 @@
         }
 
         .edu-card {
-            padding: 25px;
-            background: white;
-            border: 1px solid #ddd;
-            border-radius: 5px;
+            padding: 30px;
+            background: #1a2941;
+            border: 1px solid #344056;
+            border-radius: 15px;
+        }
+
+        .edu-card:hover {
+            border-color: #8bd5ff;
+        }
+
+        .edu-icon {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #263b56;
+            color: #8bd5ff;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .edu-card small {
+            color: #b5a2ff;
+            font-weight: bold;
         }
 
         .edu-card h3 {
-            font-size: 22px;
+            font-size: 24px;
         }
 
         .edu-card p {
-            color: #68756f;
+            color: #aab6c9;
         }
 
-        .contact {
-            background: #245b48;
-            color: white;
-            padding: 55px 0;
+        .contact-box {
+            padding: 40px;
+            background: linear-gradient(120deg, #1a2941, #283456);
+            border: 1px solid #344056;
+            border-radius: 20px;
         }
 
-        .contact p {
-            color: #ddd;
+        .contact-box h2 {
+            font-size: 40px;
         }
 
-        .contact a {
-            color: #c7e27b;
-            margin-right: 25px;
+        .contact-box p {
+            color: #aab6c9;
+        }
+
+        .contact-box a {
+            display: inline-block;
+            padding: 12px 15px;
+            margin: 10px 10px 0 0;
+            border: 1px solid #46536d;
+            border-radius: 8px;
             overflow-wrap: anywhere;
         }
 
+        .contact-box a:hover {
+            color: #8bd5ff;
+            border-color: #8bd5ff;
+        }
+
         footer {
-            padding: 20px 0;
-            color: #68756f;
+            text-align: center;
+            padding: 25px;
+            color: #aab6c9;
             font-size: 14px;
         }
 
-        @media (max-width: 700px) {
+        @media (max-width: 750px) {
+
             header {
                 flex-direction: column;
                 gap: 15px;
@@ -239,18 +289,9 @@
 
             .hero {
                 grid-template-columns: 1fr;
-                text-align: center;
+                padding: 60px 0;
             }
 
-            .intro {
-                margin: auto;
-            }
-
-            .visual {
-                min-height: 270px;
-            }
-
-            .about-grid,
             .education {
                 grid-template-columns: 1fr;
             }
@@ -259,15 +300,33 @@
                 font-size: 55px;
             }
 
-            h2 {
+            h2.section-title {
                 font-size: 35px;
             }
 
-            .contact a {
-                display: block;
-                margin: 12px 0;
+            .contact-box {
+                padding: 25px;
             }
+
         }
+
+        @media (max-width: 450px) {
+
+            .profile-line {
+                flex-direction: column;
+                gap: 3px;
+            }
+
+            .profile-line span:last-child {
+                text-align: left;
+            }
+
+            h1 {
+                font-size: 45px;
+            }
+
+        }
+
     </style>
 </head>
 
@@ -276,142 +335,186 @@
     <div class="container">
 
         <header>
-            <div class="logo">ARISH<span>.</span></div>
+
+            <div class="logo">
+                AT <span>/ PORTFOLIO</span>
+            </div>
 
             <nav>
                 <a href="#about">About</a>
                 <a href="#education">Education</a>
                 <a href="#contact">Contact</a>
             </nav>
+
         </header>
 
         <main>
 
             <div class="hero">
+
                 <div>
-                    <div class="eyebrow">PERSONAL PORTFOLIO</div>
+
+                    <div class="tag">
+                        Student | Technology Enthusiast
+                    </div>
 
                     <h1>
-                        Hi, I'm<br>
-                        <span>Arish Thapa.</span>
+                        Building My<br>
+                        Future In <span>Tech.</span>
                     </h1>
 
-                    <p class="intro">
-                        A student building a strong foundation in
-                        information technology, exploring creativity
-                        and technology to solve real-world problems.
+                    <p class="lead">
+                        I'm Arish Thapa, a BIM student with a growing
+                        interest in information technology, digital
+                        ideas, and continuous learning.
                     </p>
 
-                    <a href="#education" class="btn">My Education</a>
-                    <a href="#contact" class="btn secondary">Contact Me</a>
+                    <a href="#contact" class="button">
+                        Contact Me
+                    </a>
+
+                    <a href="#about" class="button secondary">
+                        Explore Profile
+                    </a>
+
                 </div>
 
-                <div class="visual">
-                    <div class="monogram">AT</div>
-                    <small>CURIOUS MIND · GROWING EVERY DAY</small>
+                <div class="profile-card">
+
+                    <div class="avatar">AT</div>
+
+                    <h2>Arish Thapa</h2>
+
+                    <p class="sub">
+                        BIM Student | IMS College
+                    </p>
+
+                    <div class="profile-line">
+                        <span>Email</span>
+                        <span>arishthapa90@gmail.com</span>
+                    </div>
+
+                    <div class="profile-line">
+                        <span>Contact</span>
+                        <span>9748287570</span>
+                    </div>
+
+                    <div class="profile-line">
+                        <span>Education</span>
+                        <span>BIM | +2 Management</span>
+                    </div>
+
                 </div>
+
             </div>
 
             <section id="about">
 
-                <h2>A Little About Me.</h2>
+                <div class="kicker">
+                    01 / INTRODUCTION
+                </div>
 
-                <div class="about-grid">
+                <h2 class="section-title">
+                    Who I Am
+                </h2>
+
+                <div class="about-panel">
+
+                    <strong>
+                        Hello, and welcome to my portfolio.
+                    </strong>
 
                     <p>
-                        I'm Arish Thapa, currently studying BIM at
-                        IMS College. I'm interested in technology
-                        and the opportunities it creates.
+                        I'm Arish Thapa, currently pursuing BIM
+                        at IMS College. I enjoy learning new things
+                        and discovering how technology can be used
+                        in everyday life.
 
-                        This portfolio is a simple introduction
-                        to who I am and my educational journey.
+                        I'm focused on developing my knowledge,
+                        improving my abilities, and preparing for
+                        future opportunities.
                     </p>
 
-                    <div class="facts">
-
-                        <div class="fact">
-                            <strong>01</strong>
-                            <span>Always Learning</span>
-                        </div>
-
-                        <div class="fact">
-                            <strong>02</strong>
-                            <span>Technology Focused</span>
-                        </div>
-
-                        <div class="fact">
-                            <strong>BIM</strong>
-                            <span>Current Program</span>
-                        </div>
-
-                        <div class="fact">
-                            <strong>Nepal</strong>
-                            <span>Based In</span>
-                        </div>
-
-                    </div>
                 </div>
+
             </section>
 
             <section id="education">
 
-                <h2>My Education.</h2>
+                <div class="kicker">
+                    02 / ACADEMIC BACKGROUND
+                </div>
+
+                <h2 class="section-title">
+                    My Education
+                </h2>
 
                 <div class="education">
 
                     <div class="edu-card">
+
+                        <div class="edu-icon">01</div>
+
+                        <small>CURRENT STUDIES</small>
+
                         <h3>BIM</h3>
+
                         <p>IMS College</p>
-                        <small>Current Studies</small>
+
                     </div>
 
                     <div class="edu-card">
+
+                        <div class="edu-icon">02</div>
+
+                        <small>HIGHER SECONDARY</small>
+
                         <h3>+2 Management</h3>
-                        <p>Triton International College</p>
-                        <small>Higher Secondary Education</small>
+
+                        <p>
+                            Triton International College
+                        </p>
+
                     </div>
 
                 </div>
+
+            </section>
+
+            <section id="contact">
+
+                <div class="contact-box">
+
+                    <div class="kicker">
+                        03 / GET IN TOUCH
+                    </div>
+
+                    <h2>Let's Connect!</h2>
+
+                    <p>
+                        For questions, collaboration, or just
+                        to say hello, feel free to contact me.
+                    </p>
+
+                    <a href="mailto:arishthapa90@gmail.com">
+                        Email: arishthapa90@gmail.com
+                    </a>
+
+                    <a href="tel:9748287570">
+                        Phone: 9748287570
+                    </a>
+
+                </div>
+
             </section>
 
         </main>
 
+        <footer>
+            © 2026 Arish Thapa | Designed with HTML5 & CSS3
+        </footer>
+
     </div>
-
-    <section class="contact" id="contact">
-
-        <div class="container">
-
-            <h2>Let's Connect!</h2>
-
-            <p>
-                Have a question or opportunity?
-                Feel free to contact me.
-            </p>
-
-            <p>
-                Email:
-                <a href="mailto:arishthapa90@gmail.com">
-                    arishthapa90@gmail.com
-                </a>
-            </p>
-
-            <p>
-                Phone:
-                <a href="tel:9748287570">
-                    9748287570
-                </a>
-            </p>
-
-        </div>
-
-    </section>
-
-    <footer>
-        <div class="container">
-            © 2026 Arish Thapa. All Rights Reserved.
-        </div>
-    </footer>
 
 </body>
 </html>
